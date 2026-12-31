@@ -31,7 +31,7 @@ const db = getDatabase(app);
 
 window.NM_CONFIG_READY = (async () => {
   try {
-    const snapshot = await get(child(ref(db), "secrets/token"));
+    const snapshot = await get(child(ref(db), "token"));
 
     if (snapshot.exists()) {
       window.NM_ADMIN_CONFIG.token = snapshot.val();
