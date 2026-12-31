@@ -6,5 +6,5 @@ window.NM_ADMIN_CONFIG = {
   publicRepo: "nucularmeatball",
   adminRepo: "nuclearmeatball-admin",
   branch: "main",
-  token: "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"
+  token: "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"
 };
